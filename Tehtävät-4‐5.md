@@ -3,13 +3,14 @@ Sensoridata-sovellus
 Tämä Node.js-sovellus vastaanottaa sensoridataa MQTT:n kautta ja tallentaa sen MongoDB Atlas -pilvitietokantaan. Sovellus toimii Herokussa taustaprosessina (worker-dyno), ja sitä voi ohjata Node-RED dashboardilta MQTT-viesteillä.
 
 🔧 Käytetyt teknologiat
-Node.js
-MQTT (Mosquitto broker)
-MongoDB Atlas
-Heroku (julkaisu)
-Node-RED (dashboard ja ohjaus)
-Git + GitHub (versionhallinta, dokumentaatio)
-CI/CD: Heroku + GitHub deploy-integraatio
+* Node.js
+* MQTT (Mosquitto broker)
+* MongoDB Atlas
+* Heroku (julkaisu)
+* Node-RED (dashboard ja ohjaus)
+* Git + GitHub (versionhallinta, dokumentaatio)
+* CI/CD: Heroku + GitHub deploy-integraatio
+
 🚀 Asennus ja ajo paikallisesti
 Asenna riippuvuudet:
 
