@@ -14,14 +14,14 @@ Tämä Node.js-sovellus vastaanottaa sensoridataa MQTT:n kautta ja tallentaa sen
 🚀 Asennus ja ajo paikallisesti
 Asenna riippuvuudet:
 
-npm install
+* npm install
 Käynnistä sovellus:
 
-node mqtt_mongo.js
+* node mqtt_mongo.js
 Muokkaa MongoDB URI mqtt_mongo.js-tiedostossa tai käytä ympäristömuuttujaa.
 
 🛰 MQTT-topicit
-Sensoridata: julkaise JSON-viestit topicilla automaatio/#, esim:
+* Sensoridata: julkaise JSON-viestit topicilla automaatio/#, esim:
 {
   "Time": "2025-05-29T13:45:00",
   "T": 24.3,
@@ -30,14 +30,19 @@ Sensoridata: julkaise JSON-viestit topicilla automaatio/#, esim:
   "CO2": 800,
   "pCount": 12
 }
+
 Ohjaus: topic control/enable
+
 Payload: true tai false
+
 Ohjaa datan tallennuksen päälle/pois
+
 📦 Tiedostot
 mqtt_mongo.js – pääsovellus (MQTT + MongoDB)
 Procfile – Heroku-dynon määrittely (worker: node mqtt_mongo.js)
 package.json – riippuvuudet
 README.md – dokumentaatio
+
 🔁 CI/CD
 Heroku on yhdistetty GitHub-repoon:
 
