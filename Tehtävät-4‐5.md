@@ -48,3 +48,7 @@ Heroku on yhdistetty GitHub-repoon:
 
 Käytössä automaattinen deploy (Enable Automatic Deploys)
 Jokainen git push GitHubiin päivittää Heroku-sovelluksen
+
+![image](https://github.com/user-attachments/assets/a0984231-102f-49af-a323-d0365358259c)
+
+Tehtävä oli edellisten kanssa selkeä, mutta vaati hieman enemmän aivonystyröiden käyttöä. Jouduin jututtaa vähän tekoälyäkin, kun CMD:n jotkut virhekoodit esiintyivät minulla, mutta ei luennossa. Sain kuitenkin kaiken toimimaan ja pushattua kaiken herokuun. Kiitos kurssista :D ja hyvää kesää.
